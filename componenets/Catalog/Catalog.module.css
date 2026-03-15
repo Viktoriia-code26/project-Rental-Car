@@ -1,0 +1,36 @@
+
+.list {
+    display: grid;
+    grid-template-columns: repeat(4, 276px);
+    gap: 48px 24px;
+    justify-content: center;
+
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.loadMore {
+  display: block;
+  margin: 80px auto 0;
+  min-width: 156px;
+  height: 44px;
+  padding: 0 24px;
+
+border: 1px solid var(--button);
+  border-radius: 12px;
+  background: transparent;
+  color: #121417;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  }
+
+  .loadMore:hover,
+  .loadMore:focus {
+    border: 1px solid var(--button-hover);
+  }
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 84px 24px 0;
+}

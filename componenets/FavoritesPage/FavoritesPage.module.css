@@ -1,0 +1,34 @@
+.section {
+    padding: 84px 0 124px;
+}
+
+.container {
+    max-width: 1224px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.title {
+    margin: 0 0 40px;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #101828;
+}
+
+.empty {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #8a8a89;
+}
+
+.list {
+    display: grid;
+    grid-template-columns: repeat(4, 276px);
+    gap: 48px 24px;
+    justify-content: center;
+
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}

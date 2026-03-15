@@ -1,0 +1,67 @@
+.hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 0 20px;
+    color: #ffffff;
+    text-align: center;
+    overflow: hidden;
+
+    background: #000 url("/HomeCar.webp") center / cover no-repeat;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.52);
+    z-index: 0;
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    max-width: 783px;
+    margin: 436px 329px 60px 329px;
+}
+
+.title {
+font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 120%;
+    text-align: center;
+    color: var(--white);
+}
+
+.description {
+    margin-top: 16px;
+font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 133%;
+    text-align: center;
+    color: var(--white);
+    margin-bottom: 40px;
+}
+
+
+.buttonCatalog {
+    border-radius: 12px;
+    padding: 12px 99px;
+    width: 276px;
+    height: 44px;
+    background: var(--button);
+    font-family: var(--font-family);
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 125%;
+        color: var(--white);
+        cursor: pointer;
+}
+
+.buttonCatalog:hover,
+.buttonCatalog:focus {
+    background: var(--button-hover);  
+}

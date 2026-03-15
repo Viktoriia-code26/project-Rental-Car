@@ -1,0 +1,129 @@
+.section {
+    padding: 84px 120px 104px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 640px 1fr;
+    gap: 72px;
+    align-items: start;
+}
+
+.image {
+    width: 100%;
+    height: 512px;
+    object-fit: cover;
+    border-radius: 18px;
+    display: block;
+    margin-bottom: 40px;
+}
+
+.titleRow {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.title {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+    color: #121417;
+}
+
+.id {
+    font-size: 14px;
+    color: #8a8a89;
+}
+
+.meta {
+    margin: 0 0 16px;
+    font-size: 14px;
+    color: #121417;
+}
+
+.dot {
+    margin: 0 8px;
+}
+
+.price {
+    margin: 0 0 32px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #3470ff;
+}
+
+.description {
+    margin: 0 0 68px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #121417;
+    max-width: 488px;
+}
+
+.block {
+    margin-bottom: 48px;
+}
+
+.blockTitle {
+    margin: 0 0 20px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #121417;
+}
+
+.list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.list li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+
+    font-size: 16px;
+    line-height: 1.5;
+    color: #121417;
+}
+
+.icon {
+    flex-shrink: 0;
+    display: block;
+    color: #121417;
+}
+
+.block {
+    margin-bottom: 40px;
+}
+
+.blockTitle {
+    margin: 0 0 20px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #121417;
+}
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 24px;
+    width: 100%;
+    height: 44px;
+    border: none;
+    border-radius: 12px;
+    background: #3470ff;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}

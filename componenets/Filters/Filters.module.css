@@ -1,0 +1,95 @@
+.filters {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.label {
+    font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 133%;
+        color: var(--gray);
+}
+
+.select {
+    min-width: 204px;
+    height: 44px;
+    padding: 0 16px;
+    border: none;
+    border-radius: 12px;
+    background: #f7f7f7;
+    outline: none;
+    font-family: var(--font-family);
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 125%;
+        color: var(--main);
+}
+
+.mileageGroup {
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 12px;
+    background: var(--inputs);
+}
+
+.inputWrap {
+    display: flex;
+    align-items: center;
+    width: 160px;
+    height: 44px;
+    padding: 0 16px;
+    background: var(--inputs);
+}
+
+.inputWrap:first-child {
+    border-right: 1px solid var(--gray-light);
+}
+
+.prefix {
+    margin-right: 4px;
+    font-size: 16px;
+    line-height: 1.25;
+    color: var(--main);
+    white-space: nowrap;
+}
+
+.input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    outline: none;
+
+    font-size: 16px;
+    line-height: 1.25;
+    color: var(--main);
+}
+
+.button {
+    min-width: 156px;
+    height: 44px;
+    border: none;
+    border-radius: 12px;
+    background: #3470ff;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.button:hover,
+.button:focus {
+    background: #0b44cd;
+}
+.icon {
+    color: #3470ff;
+}

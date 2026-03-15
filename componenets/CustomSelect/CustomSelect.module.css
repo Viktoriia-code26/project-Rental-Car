@@ -1,0 +1,73 @@
+.filters {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 56px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.33;
+    color: #8a8a89;
+}
+
+.mileageGroup {
+    display: flex;
+}
+
+.input {
+    width: 160px;
+    height: 44px;
+    padding: 0 16px;
+    border: none;
+    background: #f7f7f7;
+    outline: none;
+
+    font-size: 16px;
+    line-height: 1.25;
+    color: #121417;
+}
+
+.input::placeholder {
+    color: #121417;
+}
+
+.input:first-child {
+    border-right: 1px solid rgba(18, 20, 23, 0.1);
+    border-radius: 12px 0 0 12px;
+}
+
+.input:last-child {
+    border-radius: 0 12px 12px 0;
+}
+
+.button {
+    min-width: 156px;
+    height: 44px;
+    padding: 0 24px;
+    border: none;
+    border-radius: 12px;
+    background: #3470ff;
+    color: #fff;
+
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.25;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.button:hover,
+.button:focus {
+    background: #0b44cd;
+}
